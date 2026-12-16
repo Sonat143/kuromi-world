@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kuromi World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <img class="kuromi" src="images/kuromi-icon.png" alt="Kuromi">
+    <section class="card">
+      <img class="title" src="images/kuromi-world-title.png" alt="Kuromi World">
+      <div id="content">
+        <form id="nickname-form" autocomplete="off">
+          <h1 class="question">What nickname did Win gave you?</h1>
+          <input id="nickname" type="text" placeholder="Type here" maxlength="30">
+          <p id="error" class="error" role="alert"></p>
+          <button type="submit">ENTER</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

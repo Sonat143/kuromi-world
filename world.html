@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kuromi World</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Block direct access: must pass the nickname check first
+    if (sessionStorage.getItem("kuromiAccess") !== "granted") {
+      window.location.replace("index.html");
+    }
+  </script>
+</head>
+<body class="world">
+  <main class="world-wrap">
+    <img class="world-icon" src="images/kuromi-icon.png" alt="Kuromi">
+    <img class="world-title" src="images/kuromi-world-title.png" alt="Kuromi World">
+    <nav class="menu">
+      <a class="menu-item" href="letter.html">
+        <img src="images/letter.png" alt="" onerror="this.onerror=null;this.src='images/kuromi-icon.png'">
+        <span>Letter</span>
+      </a>
+      <a class="menu-item" href="drawings.html">
+        <img src="images/drawings.png" alt="" onerror="this.onerror=null;this.src='images/kuromi-icon.png'">
+        <span>Drawings</span>
+      </a>
+      <a class="menu-item" href="sunset.html">
+        <img src="images/sunset.png" alt="" onerror="this.onerror=null;this.src='images/kuromi-icon.png'">
+        <span>Sunset</span>
+      </a>
+      <a class="menu-item" id="surprise-link" href="surprise.html">
+        <img src="images/surprise.png" alt="" onerror="this.onerror=null;this.src='images/kuromi-icon.png'">
+        <span>Surprise</span>
+      </a>
+    </nav>
+  </main>
+
+  <!-- Warning popup shown before the Surprise page -->
+  <div class="warn" id="warning" hidden>
+    <div class="warn-card" role="dialog" aria-modal="true" aria-labelledby="warn-text">
+      <img class="warn-img" src="images/warning.png" alt="Kuromi holding a warning sign">
+      <p class="warn-text" id="warn-text">you need a privacy phi, it contains landian natin dito</p>
+      <div class="warn-actions">
+        <button class="warn-btn warn-back" id="warn-back" type="button">Go back</button>
+        <a class="warn-btn" id="warn-go" href="surprise.html">Continue</a>
+      </div>
+    </div>
+  </div>
+  <script src="world.js"></script>
+  <script>initWorld();</script>
+</body>
+</html>
